@@ -1,0 +1,4 @@
+Hello this is a file Handeling example!
+ This line is added by append mode
+This line is added by append modeWith open file example
+With open file example
